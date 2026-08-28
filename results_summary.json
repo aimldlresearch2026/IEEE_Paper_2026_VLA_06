@@ -1,0 +1,78 @@
+{
+  "paper": "06_rl_rewards",
+  "theme": "06_RL_Post_Training_Rewards_and_Credit_Assignment",
+  "table3_results": [
+    [
+      "Metric",
+      "Value",
+      "Denominator / note"
+    ],
+    [
+      "Exported reward count",
+      "712",
+      "194 captions"
+    ],
+    [
+      "Reward bound compliance",
+      "712 / 712 in (0, 1]",
+      "0 violations"
+    ],
+    [
+      "Phase distribution",
+      "transport 351, grasp 184, release 166, approach 136, other 67, manipulate 65, recover 32",
+      "712 total"
+    ],
+    [
+      "Phase skew ratio",
+      "10.97:1",
+      "transport / recover"
+    ],
+    [
+      "Risk-lexicon matches",
+      "1 of 194",
+      "drives chunk-2 via risk path"
+    ],
+    [
+      "Mean actions per episode",
+      "3.67",
+      "194 captions"
+    ]
+  ],
+  "table5_artifact_ledger": [
+    [
+      "Artifact",
+      "SHA-256",
+      "Producing code"
+    ],
+    [
+      "bridge_..._rewards.csv",
+      "d1ed8300...",
+      "audit_bridge()"
+    ],
+    [
+      "bridge_temporal_memory.jsonl",
+      "32ffcb33...",
+      "audit_bridge()"
+    ],
+    [
+      "enhancement_metrics.json",
+      "6480d632...",
+      "write_summary()"
+    ],
+    [
+      "TEST_RESULTS.txt",
+      "663b0dd7...",
+      "21-test suite"
+    ],
+    [
+      "run_enhancement_suite.py",
+      "7a20cbde...",
+      "source (identity)"
+    ]
+  ],
+  "comparison_row": [
+    "Learned process rewards and temporal RL",
+    "Reward values are trained jointly with the policy and not independently recomputable",
+    "Auditable, bounded phase-progress labels linked to each source action, recomputable without retraining"
+  ]
+}
